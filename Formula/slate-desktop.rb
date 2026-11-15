@@ -1,7 +1,7 @@
 class SlateDesktop < Formula
   desc "Small indentation-structured, garbage-collected language, desktop edition (adds slate:window)"
   homepage "https://github.com/slate-language/slate"
-  version "0.2.1"
+  version "0.2.2"
   license "ISC"
 
   # The desktop edition is slate built with the `desktop` feature list -- the default
@@ -13,7 +13,7 @@ class SlateDesktop < Formula
   on_macos do
     on_arm do
       url "https://github.com/slate-language/slate/releases/download/v#{version}/slate-desktop-#{version}-darwin-arm64.tar.gz"
-      sha256 "f99e5b2fbab2760c07efc48771575762fee0a2d549b721fbfb364d6f158a34e1"
+      sha256 "af78de7f2131227b7e846e1d2d6e7c01d31804bf7679a14d488a46ea8c6b6f71"
     end
 
     # The census (`otool -L slate`) is the standard edition's two system lines plus
