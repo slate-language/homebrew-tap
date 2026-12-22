@@ -1,7 +1,7 @@
 class Slate < Formula
   desc "Small indentation-structured, garbage-collected language, written in sysl"
   homepage "https://github.com/slate-language/slate"
-  version "0.4.0"
+  version "0.5.0"
   license "ISC"
 
   # macOS on Apple silicon only. Linux is not a release platform until sysl publishes Linux builds; until
@@ -12,7 +12,7 @@ class Slate < Formula
   on_macos do
     on_arm do
       url "https://github.com/slate-language/slate/releases/download/v#{version}/slate-#{version}-darwin-arm64.tar.gz"
-      sha256 "cd2562ada3f4ec82895b937947a40280ced8c47a53b100ff0ce39e13a61acca0"
+      sha256 "6bb590c97e7aec3cb1c67e3bc3e02308b2f70b3355fc208aa941c676f8ecd0f4"
     end
   end
 
